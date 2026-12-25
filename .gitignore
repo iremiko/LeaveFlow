@@ -1,0 +1,14 @@
+# Build outputs
+bin/
+obj/
+
+# macOS
+.DS_Store
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# IDE
+.idea/
